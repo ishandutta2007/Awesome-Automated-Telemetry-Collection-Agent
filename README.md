@@ -142,14 +142,14 @@ A curated list of the best open-source automated telemetry collection agents, Op
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global observability platform and telemetry collection market is estimated at **$10.4B–$11.9B** in 2025–2026 (with core observability software at ~$3.3B–$3.6B), growing at an **11%–16% CAGR** driven by cloud-native adoption, OpenTelemetry, and AI/LLM workload monitoring. The sector is **moderately fragmented** overall due to high tool sprawl and open-source standards lowering barriers to entry, though enterprise spend is increasingly **concentrated** among a few dominant platform consolidators (Datadog, Cisco/Splunk, Dynatrace, New Relic).
 
-* [Dynatrace OneAgent](https://dynatrace.com) - Single, automated full-stack telemetry agent that discovers and instruments all processes, microservices, containers, logs, RUM, and Smartscape dependencies with zero code changes.
-
-* [Datadog Agent](https://datadoghq.com) - Unified, lightweight host and container agent collecting system metrics, APM traces, logs, network flows, continuous profiles, and cloud security telemetry across 800+ integrations.
-
-* [New Relic Infrastructure & APM Agents](https://newrelic.com) - Automated telemetry collection agents providing code-level diagnostics, host/container metrics, eBPF profiling, and browser/mobile RUM into New Relic One.
-
-* [Splunk Universal Forwarder & OpenTelemetry Collector](https://splunk.com) - Enterprise telemetry collection agents designed for reliable, high-throughput forwarding of machine data, logs, metrics, and traces to Splunk Cloud and Observability Cloud.
-
-* [Sysdig Agent](https://sysdig.com) - Kernel-level eBPF and syscall telemetry agent powering Sysdig Secure and Monitor for real-time container threat detection, compliance, and performance visibility.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Datadog Agent](https://datadoghq.com) | Unified, lightweight host and container agent collecting system metrics, APM traces, logs, network flows, continuous profiles, and cloud security telemetry across 800+ integrations. | **$15/host/month** (Infrastructure Pro, billed annually; $18/host/month on-demand). | **Free forever:** Up to **5 hosts** with **1-day (24h)** metric retention (Infrastructure Basic). | **~$55B–$65B** market cap ($3.43B FY25 revenue) |
+| [Splunk Universal Forwarder & OpenTelemetry Collector](https://splunk.com) | Enterprise telemetry collection agents designed for reliable, high-throughput forwarding of machine data, logs, metrics, and traces to Splunk Cloud and Observability Cloud. | **$15/host/month** (Observability Cloud Infrastructure Monitoring, billed annually). | **Free forever:** Up to **15 hosts** on Observability Cloud Free Edition (14-day trial with 5 GB/day ingest for Splunk Cloud Platform). | **$28B** (Cisco acquisition valuation; $4.22B FY24 revenue) |
+| [Dynatrace OneAgent](https://dynatrace.com) | Single, automated full-stack telemetry agent that discovers and instruments all processes, microservices, containers, logs, RUM, and Smartscape dependencies with zero code changes. | **$0.01/host-hour** (~$7/host/month) for Foundation & Discovery; **$0.04/host-hour** (~$29/host/month) for Infrastructure Monitoring. | **15-day free trial** with full platform access (no permanent free tier). | **~$12.4B–$13.6B** market cap ($2.02B FY26 revenue) |
+| [New Relic Infrastructure & APM Agents](https://newrelic.com) | Automated telemetry collection agents providing code-level diagnostics, host/container metrics, eBPF profiling, and browser/mobile RUM into New Relic One. | **$0.40/GB** ingested beyond the free allowance (Standard data); Core users at **$49/user/month**. | **Free forever:** **100 GB/month** data ingest, 1 full platform user, and unlimited basic users. | **$6.5B** (Francisco Partners/TPG acquisition valuation; ~$925M revenue) |
+| [Sysdig Agent](https://sysdig.com) | Kernel-level eBPF and syscall telemetry agent powering Sysdig Secure and Monitor for real-time container threat detection, compliance, and performance visibility. | **~$20/host/month** estimated starting baseline (quote-based per host/node). | **30-day free trial** for Sysdig Secure and Monitor (no permanent free tier). | **$2.5B** valuation (~$280M est. revenue) |
